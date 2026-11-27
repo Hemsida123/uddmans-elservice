@@ -1,0 +1,67 @@
+UDDMANS ELSERVICE – WEBBPLATS
+Byggd 27 november 2026
+
+PUBLICERA
+Ladda upp samtliga filer och mappar i detta paket till webbplatsens rot.
+index.html är startsidan. Mapparna assets och licenses måste följa med.
+Sidan fungerar utan installation eller byggsteg, på GitHub Pages eller vanligt webbhotell.
+.nojekyll ingår för GitHub Pages. Originalwebbplatsen har inte ändrats.
+
+INNEHÅLL
+Startsida, tjänsteöversikt, nyinstallation, komplettering, felsökning,
+våra arbeten, om oss, kontakt, integritet och 404-sida.
+Egna projekt- och personalbilder från företagets befintliga webbplats.
+9 bilder i filtrerbart galleri. Klicka för att se hela bilden.
+Originalets transparenta logotyp och originalets partnersymboler.
+Film hämtad från befintliga webbplatsen, 1920x1080 och 16 sekunder utan ljud.
+Herobilden är en bildruta ur den filmen. Personen i filmen identifieras inte
+som en medarbetare. Film laddas på begäran för att hålla sidan snabb.
+Ingen AI-genererad bild har använts.
+
+KONTAKT
+Huvudnummer: 070-999 19 98
+Gemensam e-post: info@uddmanselservice.se
+Björn: bjorn@uddmanselservice.se
+Anders: 073-541 92 06
+Kim: 076-027 71 62
+Kontaktformuläret är en hjälp att skriva ett mejl: det öppnar ett utkast
+i besökarens mejlapp. Besökaren skickar själv därifrån och kan bifoga bilder.
+Det skickar INTE automatiskt och inga formuläruppgifter sparas på servern.
+Detta beskrivs vid knappen på sidan. Telefon- och vanliga mejllänkar finns också.
+
+SEO
+Unika sidtitlar och metabeskrivningar, semantiska rubriker, lokala tjänstesidor,
+alt-texter, bildmått, WebP-bilder, lokalt typsnitt, strukturerad företagsdata,
+robots.txt och sitemap.xml. Ingen garanti om viss Googleplacering.
+Canonical och sitemap pekar på https://uddmanselservice.se.
+Vid annan permanent domän måste dessa uppdateras före publicering.
+Vid byte från WordPress: kontrollera befintliga indexerade URL:er och sätt
+301-omdirigeringar för eventuella äldre adresser. Startsidan / behålls.
+Lägg till webbplatsen/sitemap i ägarens Google Search Console efter lansering.
+
+OMDÖME OCH KÄLLOR
+Olof R, Reco, 2024-07-05: 5,0/5 från 1 omdöme.
+https://www.reco.se/uddmans-elservice-ab-vastervik-mommehal-solasa-null
+Kontrollerat mot tillgängligt källinnehåll 2026-11-27.
+Reco har inte verifierat kundrelationen. Det anges intill omdömet.
+Betyget är statiskt, inte en livewidget, och måste uppdateras när nya omdömen tillkommer.
+Inga mallrecensioner, påhittade betyg eller egenrecensioner i Google-schema används.
+
+Tjänster, bilder, team, telefonnummer, e-post och sociala länkar:
+https://uddmanselservice.se/
+Org.nr 559350-9051 och adress bekräftade via Hitta och Allabolag:
+https://www.hitta.se/verksamhet/uddmans-elservice-ab-csuyzfkot
+https://www.allabolag.se/foretag/uddmans-elservice-ab/v%C3%A4stervik/byggm%C3%A4stare/2KI8B7FI5YDDT
+Sociala länkar: Facebook och Instagram som på originalwebbplatsen.
+Företaget bör godkänna innehåll och kontrollera sina bildrättigheter inför offentlig lansering.
+
+KONTROLL
+Samtliga 10 sidor kontrollerade vid 320px bredd utan sidledsöverflöde.
+Visuell kontroll vid mobil390, surfplatta768 och dator1280.
+Mobilmeny, bildfilter, bilddialog, kontaktfält och telefon-/mejlmål granskade.
+Automatisk kontroll av interna länkar, bildreferenser, metadata och strukturerad data.
+Ingen extern förfrågan eller testmejl har skickats till företaget.
+
+LICENSER
+Outfit och Phosphor-ikoner: licenser i licenses/.
+Webbplatsen använder inga externa analys- eller annonsspårningsskript.
